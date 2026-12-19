@@ -1,0 +1,6 @@
+makefun-keypair.json
+wallet.json
+credentials
+.env
+node_modules/
+*.log
